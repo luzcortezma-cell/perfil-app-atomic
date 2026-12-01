@@ -1,0 +1,9 @@
+css
+.profile-page {
+  width: 375px;
+  min-height: 812px;
+  background: #f4f4f4;
+  padding: 80px 16px 16px;
+  box-sizing: border-box;
+}
+.profile-page__logout { text-align: center; margin-top: 24px; }
