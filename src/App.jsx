@@ -1,5 +1,6 @@
-import Button from './components/atoms/Button/Button';
+import MenuItem from './components/molecules/MenuItem/MenuItem';
+import { Languages } from 'lucide-react';
 
 export default function App() {
-  return <Button>Logout</Button>;
+  return <MenuItem icon={<Languages size={18} />} label="Language" />;
 }
